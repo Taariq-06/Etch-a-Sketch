@@ -1,9 +1,5 @@
 # Etch-a-Sketch
-<<<<<<< HEAD
 **[Live demo]https://taariq-06.github.io/Etch-a-Sketch/
-=======
-https://taariq-06.github.io/Etch-a-Sketch/
->>>>>>> c6158bacd753cd73d40201a4b4c1c4fef9383f85
 
 The project tasked me to create a sketch-like programe using JavaScript as part of JavaScript module in the Foundations course of the Odin Project Curriculum.
 
